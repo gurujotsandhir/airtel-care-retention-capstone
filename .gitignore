@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (never commit keys)
+.env
+*.env
+
+# Binary SQLite Database (built by build_db.py — NOT graded)
+data/care.db
+
+# OS / IDE cache files
+.DS_Store
+.vscode/
+.idea/
+
+# Pytest cache
+.pytest_cache/
