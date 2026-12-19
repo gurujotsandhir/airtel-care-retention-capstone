@@ -1,0 +1,4 @@
+query,engine,rows,status
+q09_features,sqlite,2388,PASSED
+q09_features,pandas,2388,PASSED
+q09_features,duckdb,2388,PASSED

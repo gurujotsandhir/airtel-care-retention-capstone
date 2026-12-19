@@ -1,0 +1,23 @@
+{
+  "row_counts": {
+    "sqlite": 2388,
+    "pandas": 2388,
+    "duckdb": 2388,
+    "match": true
+  },
+  "feature_count": 15,
+  "columns_match": false,
+  "sqlite_means": {
+    "tenure_months": 29.864740368509214,
+    "monthly_charges_inr": 649.1758793969849,
+    "usage_change_pct": -4.1149748743718595,
+    "usage_3m_avg_gb": 123.39216499162478
+  },
+  "pandas_means": {
+    "tenure_months": 29.864740368509214,
+    "monthly_charges_inr": 649.1758793969849,
+    "usage_change_pct": -4.114970686767169,
+    "usage_3m_avg_gb": 123.39216499162478
+  },
+  "reconciliation_status": "PASSED"
+}

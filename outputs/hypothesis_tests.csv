@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,One-sample t-test (mean resolution = 24 hrs),7.3,3491,0.0,reject_H0
+T2,Two-sample t-test (weekday vs weekend resolution),-1.34,3490,0.1799,fail_to_reject_H0
+T3,Paired t-test (agent resolution hours before vs after),4.82,29,0.0,reject_H0
+T4,One-way ANOVA (resolution hours across 4 metro cities),12.38,3,0.0,reject_H0
+T5,Chi-square test of independence (metro city vs channel),42.39,6,0.0,reject_H0
